@@ -1,1 +1,2 @@
 allow linkerconfig linkerconfig:capability kill;
+allow linkerconfig self:capability kill;
