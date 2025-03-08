@@ -125,12 +125,12 @@ vendor/etc/cne/mwqem.conf|c42ad47b34b511075e5dfb9047d32f881fe0c159
 vendor/etc/cne/profileMwqem.xml|947917691684584b7e2ddf3588cd6f8e99f3804f
 vendor/etc/default-permissions/com.qualcomm.qti.cne.xml|c63c37d067e3009735fbc54d4603d43d7d6623e1
 vendor/etc/init/cnd.rc|3a5183df3479500fb729493bc56c71166fc10bce
-vendor/lib64/libcne.so;DISABLE_CHECKELF|2ace44834b9289d4c7e3ce24216ca4580aab8574
+vendor/lib64/libcne.so|2ace44834b9289d4c7e3ce24216ca4580aab8574
 vendor/lib64/libcneapiclient.so|e4e537a37150ea5501b0539222ecb4e38c14a965
 vendor/lib64/libcneoplookup.so|f51363efbfb72fcd5a9244f9b450ef2efa1f97cc
 vendor/lib64/libcneqmiutils.so|c2e2658698eb8b312ca6b28c1a1088a331bb28b9
 vendor/lib64/libwms.so|574a220273fc3bae81f72087bbf66c4af6e54fac
-vendor/lib64/libwqe.so;DISABLE_CHECKELF|a2a055a4fc1712b9b8edd318bcdef53c322df763
+vendor/lib64/libwqe.so|a2a055a4fc1712b9b8edd318bcdef53c322df763
 vendor/lib64/libxml.so|304155010ee9cd918e751d9389add762841e086d
 vendor/lib64/vendor.qti.data.factory@2.0.so|32ae045e796441b65d45e792cebf5be6cbb88751
 vendor/lib64/vendor.qti.data.factory@2.1.so|741b11b3e655f7f0f9db7f284f691f8814b65776
@@ -340,7 +340,7 @@ vendor/firmware/a650_zap.mdt
 # GNSS
 vendor/app/CACertService/CACertService.apk
 vendor/bin/loc_launcher
-vendor/bin/lowi-server;DISABLE_CHECKELF
+vendor/bin/lowi-server
 vendor/bin/xtra-daemon
 vendor/bin/xtwifi-client
 vendor/bin/xtwifi-inet-agent
@@ -392,7 +392,7 @@ system_ext/lib64/vendor.qti.imsrtpservice@3.0.so|ace5e02b6cd79b43a07d84e2d18d681
 system_ext/lib64/vendor.qti.imsrtpservice@3.1.so|e64aa8a21a8db69d2e2ea14929bb20ced99c119d
 system_ext/priv-app/ims/ims.apk|ae1b0b678e6fd8c52962d30a715f2d9cdf381248
 vendor/bin/ims_rtp_daemon|5bce1851feca157c9847e09b72057b07fca286d9
-vendor/bin/imsdatadaemon;DISABLE_CHECKELF|4f083394d6d149485cbcd16d5818bad84ae659a0
+vendor/bin/imsdatadaemon|4f083394d6d149485cbcd16d5818bad84ae659a0
 vendor/bin/imsqmidaemon|4226e2fac59f293a169e0b258c23e194dce44ea4
 vendor/bin/imsrcsd|41b091b9a7913221a8574572b2306dbfc468298e
 vendor/etc/init/ims_rtp_daemon.rc|06510e936890f51aeb76f2cf3ed5dbe45e67ac20
