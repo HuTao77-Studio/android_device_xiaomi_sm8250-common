@@ -176,6 +176,8 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 ifneq ($(TARGET_IS_TABLET),true)
+$(call soong_config_set,surfaceflinger,udfps_lib,//hardware/xiaomi:libudfps_extension.xiaomi)
+
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.xiaomi
 
