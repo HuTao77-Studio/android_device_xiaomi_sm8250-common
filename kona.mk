@@ -252,6 +252,9 @@ PRODUCT_PACKAGES += \
     media_codecs_performance_c2.xml \
     video_system_specs.json
 
+# Miuicamera
+$(call soong_config_set,camera,override_format_from_reserved,true)
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.nxp \
