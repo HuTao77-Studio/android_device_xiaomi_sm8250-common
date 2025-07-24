@@ -67,7 +67,7 @@ TARGET_BOOTLOADER_BOARD_NAME := kona
 TARGET_NO_BOOTLOADER := true
 
 # Camera - HIDL overrideFormat
-TARGET_CAMERA_USES_NEWER_HIDL_OVERRIDE_FORMAT = true
+$(call soong_config_set,camera,override_format_from_reserved,true)
 # Camera - Miui
 TARGET_CAMERA_PACKAGE_NAME := com.android.camera
 TARGET_CAMERA_SERVICE_EXT_LIB := //$(COMMON_PATH):libcameraservice_extension.sm8250
