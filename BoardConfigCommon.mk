@@ -66,8 +66,6 @@ BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := $(COMMON_PATH)/bluetooth/include
 TARGET_BOOTLOADER_BOARD_NAME := kona
 TARGET_NO_BOOTLOADER := true
 
-# Camera - HIDL overrideFormat
-$(call soong_config_set,camera,override_format_from_reserved,true)
 # Camera - Miui
 $(call soong_config_set,camera,package_name,com.android.camera)
 TARGET_CAMERA_SERVICE_EXT_LIB := //$(COMMON_PATH):libcameraservice_extension.sm8250
